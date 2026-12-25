@@ -19,11 +19,8 @@ edu-code-camp is a free learning app in the spirit of boot.dev and freeCodeCamp.
 
 ![A JavaScript lesson: a failing submit, the fix, and the lesson-complete window](docs/images/demo.gif)
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/edu-code-camp](https://gitguy268.github.io/edu-code-camp/) · [edu-code-camp.vercel.app](https://edu-code-camp.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 20** or newer.
@@ -51,7 +48,6 @@ edu-code-camp is a free learning app in the spirit of boot.dev and freeCodeCamp.
    ```
 
 5. **Open <http://localhost:5281/>** in your browser. Press `Ctrl+C` to stop.
-<!-- run-steps:end -->
 
 ## What's inside
 

@@ -118,7 +118,7 @@ export function startVm({ onStatus }) {
       memory_size: 256 * 1024 * 1024,
       vga_memory_size: 2 * 1024 * 1024,
       bzimage_initrd_from_filesystem: true,
-      cmdline: "rw root=host9p rootfstype=9p rootflags=trans=virtio,cache=loose modules=virtio_pci tsc=reliable console=hvc0",
+      cmdline: "rw root=host9p rootfstype=9p rootflags=trans=virtio,cache=mmap modules=virtio_pci tsc=reliable console=hvc0",
       filesystem: { baseurl: BASE + "alpine/flat/", basefs: BASE + "alpine/fs.json" },
       initial_state: saved ? { buffer: saved } : undefined,
       virtio_console: true,
